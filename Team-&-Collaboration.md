@@ -13,13 +13,15 @@
 * TBD
 
 ## Communications
-- **Slack:** _#kpi-framework_
+- **Slack:** _#kpi-framework_ (MuleSoft internal
 - **Github Discussions**
 - **Github Issues**
 
 ## Collaboration
 
-In order to collaborate with the project, please, add your contribution to a Feature Branch and create a Pull Request.
+In order to collaborate with the project, please, use a simplified feature workflow following these steps:
+- Add your contribution to a feature branch created using the convention `feature/name-of-the-feature`
+- Once it's ready, push your changes and open a pull request for a review
 
 The Pull Request will be reviewed by a member of the Core team.
 
