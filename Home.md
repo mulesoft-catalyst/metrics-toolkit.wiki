@@ -1,3 +1,3 @@
 # Metrics Accelerator
 
-- [[Team & Collaboration]]
+- [[Team-&-Collaboration]]
