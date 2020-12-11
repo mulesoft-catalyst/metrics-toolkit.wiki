@@ -20,8 +20,9 @@
 ## Collaboration
 
 In order to collaborate with the project, please, use a simplified feature workflow following these steps:
-- Add your contribution to a feature branch created using the convention `feature/name-of-the-feature`
-- Once it's ready, push your changes and open a pull request for a review
+- Fork the repository
+- From the develop branch - add your contribution to a feature branch created using the convention `feature/name-of-the-feature`
+- Once it's ready, push your changes and open a pull request (the original develop branch) for a review
 
 The Pull Request will be reviewed by a member of the Core team.
 
