@@ -13,7 +13,6 @@
 * TBD
 
 ## Communications
-- **Slack:** _#kpi-framework_ (MuleSoft internal)
 - **Github Discussions**
 - **Github Issues**
 
